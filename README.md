@@ -1,21 +1,16 @@
 # JUSTIKO HOUSE OF GROOMING
 
-A responsive single-page grooming and appointment-request website.
-
-## Files
-- `index.html` — complete website. No build step or external dependencies required.
+Responsive grooming website containing the supplied business logo, membership flyer and four haircut photos.
 
 ## Publish with GitHub Pages
-1. Create a new GitHub repository.
-2. Upload `index.html` to the repository root.
+1. Create a GitHub repository.
+2. Upload `index.html`, `README.md`, `.nojekyll`, and the complete `assets` folder to the repository root.
 3. Open **Settings → Pages**.
-4. Under **Build and deployment**, choose **Deploy from a branch**.
-5. Select `main` and `/ (root)`, then save.
-6. Wait for GitHub Pages to publish the site. The public address will appear in the Pages section.
+4. Choose **Deploy from a branch**, select `main` and `/ (root)`, then save.
+5. GitHub Pages will display the public site address when deployment finishes.
 
-## Important booking note
-The calendar lets visitors choose a date and time and sends an appointment request to the shop's WhatsApp number. It does not reserve or lock time slots and does not share availability between visitors. The shop must confirm each request manually. A real shared live calendar needs a backend/database and secure booking logic.
+## Booking note
+The calendar sends appointment requests to WhatsApp. It does not lock slots or synchronise availability across visitors. The shop confirms requests manually. A shared live calendar requires a backend/database.
 
-## Business contact
-- WhatsApp: +234 916 551 1670
-- Instagram: @justikostudio
+WhatsApp: +234 916 551 1670  
+Instagram: @justikostudio
