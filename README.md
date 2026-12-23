@@ -1,5 +1,1 @@
-JUSTIKO HOUSE OF GROOMING website
-
-Upload the contents of this folder to your connected GitHub repository. Keep the assets folder alongside index.html. Vercel will redeploy automatically after you commit the changes.
-
-The gallery includes both the original JUSTIKO video and the newly added video, as well as the haircut photos.
+JUSTIKO HOUSE OF GROOMING website. Upload the contents of this folder to the connected GitHub repository. The gallery is a swipeable slideshow with both videos and all haircut photos. Both original and new videos are preserved.
